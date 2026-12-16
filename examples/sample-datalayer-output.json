@@ -1,0 +1,5 @@
+{
+  "event": "zendesk_chat",
+  "chat_action": "chat_started",
+  "page_path": "/pricing/"
+}
